@@ -1,0 +1,14 @@
+C:\ZakharovPR-22\pract16\obj\Debug\MainWindow.g.cs
+C:\ZakharovPR-22\pract16\obj\Debug\App.g.cs
+C:\ZakharovPR-22\pract16\obj\Debug\pract16_MarkupCompile.cache
+C:\ZakharovPR-22\pract16\obj\Debug\pract16_MarkupCompile.lref
+C:\ZakharovPR-22\pract16\bin\Debug\pract16.exe.config
+C:\ZakharovPR-22\pract16\bin\Debug\pract16.exe
+C:\ZakharovPR-22\pract16\bin\Debug\pract16.pdb
+C:\ZakharovPR-22\pract16\obj\Debug\MainWindow.baml
+C:\ZakharovPR-22\pract16\obj\Debug\pract16.g.resources
+C:\ZakharovPR-22\pract16\obj\Debug\pract16.Properties.Resources.resources
+C:\ZakharovPR-22\pract16\obj\Debug\pract16.csproj.GenerateResource.cache
+C:\ZakharovPR-22\pract16\obj\Debug\pract16.csproj.CoreCompileInputs.cache
+C:\ZakharovPR-22\pract16\obj\Debug\pract16.exe
+C:\ZakharovPR-22\pract16\obj\Debug\pract16.pdb
